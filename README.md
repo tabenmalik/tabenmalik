@@ -1,16 +1,13 @@
-## Hi there 👋
+## 👋 Hi there, I'm Taben Malik
 
-<!--
-**tabenmalik/tabenmalik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer at The Applied Research Laboratories.**
 
-Here are some ideas to get you started:
+Profressional:
+* Python, C/C++, git, docker, SciPy ecosystem
+* Python wheel and conda packaging 
+* Advocate of refactoring methodologies and test driven development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Free time:
+* Solving [Project Euler](https://github.com/tabenmalik/Project-Euler) and [Advent of Code](https://github.com/tabenmalik/advent-of-code) problems
+* 3D printing with a Prusa Core 1
+* Working towards more OSS contributions (more to come soon!)
