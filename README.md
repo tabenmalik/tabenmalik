@@ -1,6 +1,6 @@
 ## 👋 Hi there, I'm Taben Malik
 
-**Software Engineer at The Applied Research Laboratories.**
+**Software Engineer for @lincc-frameworks at The University of Washington**
 
 Professional:
 * Python, C/C++, git, docker, SciPy ecosystem
